@@ -1,0 +1,11 @@
+---
+description: Keep Python modules under src/ and avoid importing through src.
+globs: "**/*.py"
+alwaysApply: true
+---
+
+# Source Layout
+
+- Main application/library modules live under `src/`.
+- Do not create import paths like `import src.some_module`.
+- Import using package names directly (for example `import svlearn_spectral`).

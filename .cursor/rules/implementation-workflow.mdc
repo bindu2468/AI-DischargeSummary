@@ -1,0 +1,24 @@
+---
+description: Small-step implementation, test-first changes, and evidence-based completion reports.
+globs:
+  - "src/**/*.py"
+  - "app/**/*.py"
+  - "tests/**/*.py"
+alwaysApply: false
+---
+
+# Implementation Workflow (Scoped)
+
+- Keep changes focused on the requested behavior; avoid unrelated refactors.
+- For behavior changes and bug fixes, prefer a small red-green-refactor cycle:
+  add or adjust a meaningful test, confirm it fails for the intended reason,
+  implement the change, then run relevant tests before refactoring.
+- For documentation-only, formatting-only, or exploratory work, a new failing test
+  may not be useful. Explain material testing gaps rather than adding token tests.
+- Run checks appropriate to the change and required project gates. Expand testing
+  when failures or affected interfaces justify it.
+- In completion reports, distinguish implemented work from verified behavior.
+  State the checks actually run and their results, plus any skipped or blocked
+  checks and unresolved obstacles. Never imply a check passed when it was not run.
+- Do not weaken tests or gates merely to obtain a passing result. If expected
+  behavior changes, explain why the corresponding assertions must change.

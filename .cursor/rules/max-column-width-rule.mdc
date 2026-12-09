@@ -1,0 +1,11 @@
+---
+description: Enforce a 100-character maximum line width for Python code.
+globs: "**/*.py"
+alwaysApply: true
+---
+
+# Max Column Width
+
+- Keep Python lines at <= 100 characters.
+- If a longer line is unavoidable, add a short inline justification comment.
+- Exception: the terminal dashed sentinel line required by `end-scripts-with-visible.mdc` is allowed.

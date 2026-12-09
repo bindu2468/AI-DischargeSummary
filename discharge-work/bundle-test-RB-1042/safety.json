@@ -1,0 +1,13 @@
+{
+  "flags": [
+    {
+      "detail": "risk of high blood potassium (hyperkalemia)",
+      "drugs": [
+        "lisinopril",
+        "potassium chloride"
+      ],
+      "kind": "INTERACTION_ON_RESTART"
+    }
+  ],
+  "run": true
+}

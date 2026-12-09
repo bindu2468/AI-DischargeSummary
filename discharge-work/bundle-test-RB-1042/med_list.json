@@ -1,0 +1,54 @@
+{
+  "lines": [
+    {
+      "name": "furosemide",
+      "note": "was 20 mg PO daily",
+      "order": {
+        "dose": "40 mg",
+        "freq": "daily",
+        "name": "furosemide",
+        "route": "PO"
+      },
+      "status": "CHANGED"
+    },
+    {
+      "name": "lisinopril",
+      "note": "",
+      "order": null,
+      "status": "HELD"
+    },
+    {
+      "name": "metoprolol succinate",
+      "note": "",
+      "order": {
+        "dose": "50 mg",
+        "freq": "daily",
+        "name": "metoprolol succinate",
+        "route": "PO"
+      },
+      "status": "CONTINUED"
+    },
+    {
+      "name": "atorvastatin",
+      "note": "",
+      "order": {
+        "dose": "40 mg",
+        "freq": "nightly",
+        "name": "atorvastatin",
+        "route": "PO"
+      },
+      "status": "CONTINUED"
+    },
+    {
+      "name": "potassium chloride",
+      "note": "",
+      "order": {
+        "dose": "20 mEq",
+        "freq": "daily",
+        "name": "potassium chloride",
+        "route": "PO"
+      },
+      "status": "NEW"
+    }
+  ]
+}

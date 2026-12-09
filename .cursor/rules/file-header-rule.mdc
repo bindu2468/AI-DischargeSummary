@@ -1,0 +1,22 @@
+---
+description: Require a standard metadata header for newly created source files.
+globs: "**/*.{py,js,ts,jsx,tsx,java,cpp,c,h}"
+alwaysApply: true
+---
+
+# File Header Standard
+
+Ensure each newly created source file begins with this header (use language-appropriate comments):
+
+```text
+# =============================================================================
+#  Filename: <actual filename>
+#
+#  Short Description: <one or two line summary>
+#
+#  Creation date: <YYYY-MM-DD>
+#  Author: <author name>
+# =============================================================================
+```
+
+For existing files that already use a different house style, preserve existing legal/copyright headers.

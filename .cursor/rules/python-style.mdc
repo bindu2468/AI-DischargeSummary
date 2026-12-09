@@ -1,0 +1,30 @@
+---
+description: Core Python coding standards for readability, typing, and tooling.
+globs: "**/*.py"
+alwaysApply: true
+---
+
+# Python Style
+
+## Language and Tooling
+- Use Python 3.12+ features when they improve clarity.
+- Use `uv` for dependency management (`pyproject.toml` is source of truth).
+- Use `ruff` for formatting and linting.
+- Add type annotations to public functions, methods, and class attributes.
+- Use Google-style docstrings for public APIs.
+- Use `loguru` for logging in application code; avoid `print` except quick local exploration scripts.
+
+## Code Quality
+- Prefer clear, idiomatic code over clever shortcuts.
+- Keep modules focused on a single responsibility.
+- Prefer composition over inheritance unless inheritance is clearly simpler.
+- Use explicit errors and avoid bare `except`.
+- Add usage examples in `tests/` or `if __name__ == "__main__":` where appropriate.
+- Prioritize kernel-level correctness, numerical clarity, and reproducibility.
+
+## Rule Boundaries
+- Import style is defined in `absolute-imports.mdc`.
+- Nesting and complexity limits are defined in `no-deep-nesting.mdc`.
+- Line-length limits are defined in `max-column-width-rule.mdc`.
+- Keyword-only API guidance is defined in `keyword-only-arguments.mdc`.
+

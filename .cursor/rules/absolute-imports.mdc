@@ -1,0 +1,28 @@
+---
+description: Require absolute imports and forbid relative imports in Python code.
+globs: "**/*.py"
+alwaysApply: true
+---
+
+# Absolute Imports
+
+- Assume exactly one canonical root package per project.
+- Never use relative imports (`from .` or `from ..`).
+- Use absolute imports from that canonical root package.
+- Never import through `src` (for example `import src.some_module` is invalid).
+- Group imports in this order with blank lines between groups:
+  1) standard library
+  2) third-party
+  3) internal project imports
+
+## Examples
+
+```python
+# Good
+from <ROOT_PACKAGE>.datamodel import ExampleModel
+from <ROOT_PACKAGE>.submodule import helper
+
+# Bad
+from .datamodel import ExampleModel
+import src.<ROOT_PACKAGE>.submodule
+```

@@ -1,0 +1,9 @@
+---
+description: Lightweight project onboarding behavior for new sessions.
+alwaysApply: false
+---
+
+# Baseline Startup Guidance
+
+On startup, review key project anchors first (`pyproject.toml`, `README`, top-level `src/`, and active task files).
+Expand to deeper scanning only as required by the user request.

@@ -1,0 +1,13 @@
+---
+description: Reproducibility rules for research and AI kernel development.
+globs: "src/**/*.py"
+alwaysApply: false
+---
+
+# Research Reproducibility
+
+- Expose seeds as explicit parameters; avoid hidden random state.
+- Record key experiment metadata (seed, commit hash, config, dataset slice).
+- Keep config-driven behavior explicit; avoid magic constants.
+- Separate pure compute kernels from IO/orchestration wrappers.
+- Use deterministic modes by default for tests and benchmarks.

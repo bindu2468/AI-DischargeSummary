@@ -1,0 +1,19 @@
+---
+description: Keep functions readable by limiting complexity and nesting.
+globs: "**/*.py"
+alwaysApply: true
+---
+
+# Low Complexity and Nesting
+
+- Target cyclomatic complexity <= 10 per function or method.
+- Keep maximum nesting depth at 2 levels.
+- Prefer guard clauses and early returns.
+- Extract deeply nested logic into small named helpers near the caller.
+- Avoid splitting cohesive logic into trivial helpers solely to meet the nesting limit.
+  Use the documented exception when extraction would make the code harder to follow.
+- Avoid clever boolean shortcuts that reduce readability.
+
+If performance or clarity requires exceeding limits, annotate with:
+- `NOTE: deep_loop_exception` in a docstring, or
+- `# allow_complexity: <one-sentence reason>` above the block.

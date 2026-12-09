@@ -1,0 +1,39 @@
+---
+description: Require keyword-only parameters and named arguments in new Python code.
+alwaysApply: true
+---
+
+# Keyword-Only Arguments
+
+For all new Python classes, functions, and methods:
+
+- Define parameters as keyword-only whenever possible.
+- Use a bare `*` after positional essentials (for methods, typically after `self` or `cls`).
+- Avoid introducing new APIs that rely on positional arguments for configurable inputs.
+- Use named arguments for configurable inputs to project-owned functions and methods.
+- Preserve idiomatic calls to built-ins and third-party APIs; their ordinary positional
+  arguments do not need justification comments.
+
+## Required Style
+
+```python
+class Example:
+    def compute(self, *, x: int, y: float) -> float:
+        return x + y
+
+result = Example().compute(x=2, y=3.5)
+```
+
+## Avoid
+
+```python
+class Example:
+    def compute(self, x: int, y: float) -> float:  # no bare *
+        return x + y
+
+result = Example().compute(2, 3.5)  # positional call
+```
+
+## Notes
+
+- If a positional argument is truly required for compatibility or protocol reasons, document the reason inline in code comments.

@@ -1,0 +1,16 @@
+---
+description: Testing expectations for unit and integration tests.
+globs: "tests/**/*.py"
+alwaysApply: false
+---
+
+# Testing Standards
+
+- Use `pytest` as the default test framework.
+- Target >= 90% coverage for `src/` over time.
+- Parametrize edge cases; use fixtures for expensive setup.
+- Mark long-running tests with `@pytest.mark.slow`.
+- Keep test style aligned with project linting and formatting rules.
+- For numerical kernels, assert tolerances explicitly (`abs`/`rel` tolerances).
+- Add deterministic-seed tests for stochastic components.
+- Add regression tests for previously observed model/inference failure modes.

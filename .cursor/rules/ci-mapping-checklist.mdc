@@ -1,0 +1,24 @@
+---
+description: Map core rules to lint, type-check, and test gates.
+alwaysApply: true
+---
+
+# CI Mapping Checklist
+
+Keep core discipline enforceable in CI:
+
+- Imports and style: `ruff check .`
+- Formatting: `ruff format --check .`
+- Typing: `mypy src tests` or equivalent strict checker
+- Tests: `pytest`
+- Coverage: `pytest --cov=src --cov-fail-under=90`
+- Optional complexity gate for critical modules
+
+Verify the project configuration actually enables the intended checks; listing these
+commands alone does not enforce every rule.
+
+Explicitly map keyword-only APIs, nesting limits, file headers, and line-width
+exceptions to configured checks or a review checklist. Do not assume Ruff enforces them.
+
+If a core rule is not automatically verifiable, mark it advisory and enforce in review.
+Coverage is a supporting signal; review whether tests check meaningful behavior and edge cases.

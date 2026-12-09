@@ -1,0 +1,19 @@
+---
+description: FastAPI conventions for API-layer code.
+globs:
+  - "app/api/**/*.py"
+  - "src/**/api/**/*.py"
+alwaysApply: false
+---
+
+# FastAPI API Standards (Scoped)
+
+- Use `APIRouter` per resource or domain.
+- For new layouts, place API modules under the canonical package in `src/`.
+  Preserve existing `app/api/` layouts unless restructuring is part of the task.
+- Validate request and response payloads with Pydantic models.
+- Use `Depends` for settings, auth, and DB/session dependencies.
+- Prefix versioned endpoints (for example `/v1/...`).
+- Restrict CORS origins and headers to explicit allowlists.
+- Keep route handlers thin; move business logic to service modules.
+- Keep API code as an interface layer; kernel/research logic stays in `src/` domain modules.

@@ -1,0 +1,20 @@
+{
+  "_warning": "ILLUSTRATIVE ONLY. Invented for a teaching exercise; NOT a clinical reference. Real systems license a maintained drug-knowledge database and have pharmacists own its content.",
+  "drugs": {
+    "furosemide":           {"unit": "mg",  "max_daily": {"PO": 600, "IV": 600}},
+    "lisinopril":           {"unit": "mg",  "max_daily": {"PO": 80}},
+    "metoprolol succinate": {"unit": "mg",  "max_daily": {"PO": 400}},
+    "atorvastatin":         {"unit": "mg",  "max_daily": {"PO": 80}},
+    "potassium chloride":   {"unit": "mEq", "max_daily": {"PO": 100}},
+    "ceftriaxone":          {"unit": "g",   "max_daily": {"IV": 4}},
+    "metformin":            {"unit": "mg",  "max_daily": {"PO": 2550}},
+    "amlodipine":           {"unit": "mg",  "max_daily": {"PO": 10}},
+    "cefazolin":            {"unit": "g",   "max_daily": {"IV": 12}},
+    "cephalexin":           {"unit": "mg",  "max_daily": {"PO": 4000}}
+  },
+  "interactions": [
+    {"pair": ["lisinopril", "potassium chloride"], "severity": "major",
+     "concern": "risk of high blood potassium (hyperkalemia)"}
+  ],
+  "frequency_per_day": {"daily": 1, "nightly": 1, "BID": 2, "TID": 3, "QID": 4, "q8h": 3, "q12h": 2, "q6h": 4}
+}

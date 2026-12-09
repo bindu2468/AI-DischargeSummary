@@ -1,0 +1,16 @@
+---
+description: Conflict resolution order across coding rules.
+alwaysApply: true
+---
+
+# Rule Precedence
+
+When two rules appear to conflict, resolve in this order:
+
+1. Correctness and safety
+2. Public API and architecture constraints
+3. Reproducibility and testability
+4. Readability and maintainability
+5. Formatting and cosmetic style
+
+If a lower-priority rule must be violated, add an inline justification comment.

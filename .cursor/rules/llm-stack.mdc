@@ -1,0 +1,20 @@
+---
+description: Conventions for LLM, agent, and pipeline modules.
+globs:
+  - "src/llm/**/*.py"
+  - "src/agents/**/*.py"
+  - "src/pipelines/**/*.py"
+  - "src/**/llm/**/*.py"
+  - "src/**/agents/**/*.py"
+  - "src/**/pipelines/**/*.py"
+alwaysApply: false
+---
+
+# LLM Stack Standards
+
+- Keep kernel logic deterministic where possible; isolate stochastic generation boundaries.
+- Prefer explicit model/config injection over hidden globals.
+- Keep prompts versioned under `prompts/` and configs under `configs/`.
+- Log experiment metadata (model version, seed, commit hash, dataset slice).
+- Keep retrieval and vector-store choices explicit and configurable.
+- Add moderation/safety checks before user-visible generated output.

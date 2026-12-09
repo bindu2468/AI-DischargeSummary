@@ -1,0 +1,21 @@
+---
+description: Authoring checklist for concise, enforceable, shareable rule files.
+alwaysApply: true
+---
+
+# Rule Authoring Standard
+
+Each rule should include:
+
+- a one-line purpose in `description`
+- explicit scope (`alwaysApply: true` or `globs`)
+- concrete directives ("do" / "avoid")
+- at least one exception path (if needed)
+- examples when ambiguity is likely
+- concise text; one concern per file
+
+## Shareable Asset Constraints
+
+- Do not hard-code project names.
+- Use placeholders like `<ROOT_PACKAGE>` in examples.
+- Keep domain-specific guidance scoped with `globs`.

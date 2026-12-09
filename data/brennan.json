@@ -1,0 +1,39 @@
+{
+  "patient": {"id": "RB-1042", "name": "Harold Brennan", "age": 68, "sex": "M"},
+  "encounter": {"admitted": "2026-11-02T06:40", "discharged": "2026-11-05T14:00",
+                "reason": "Shortness of breath and leg swelling"},
+  "home_meds": [
+    {"name": "furosemide",            "dose": "20 mg",  "route": "PO", "freq": "daily"},
+    {"name": "lisinopril",            "dose": "10 mg",  "route": "PO", "freq": "daily"},
+    {"name": "metoprolol succinate",  "dose": "50 mg",  "route": "PO", "freq": "daily"},
+    {"name": "atorvastatin",          "dose": "40 mg",  "route": "PO", "freq": "nightly"}
+  ],
+  "med_events": [
+    {"id": "E1", "ts": "2026-11-02T08:00", "action": "change", "name": "furosemide",
+     "dose": "40 mg", "route": "IV", "freq": "BID", "reason": "volume overload"},
+    {"id": "E2", "ts": "2026-11-02T08:00", "action": "start", "name": "ceftriaxone",
+     "dose": "1 g", "route": "IV", "freq": "daily", "reason": "possible pneumonia"},
+    {"id": "E3", "ts": "2026-11-03T10:00", "action": "stop", "name": "ceftriaxone",
+     "reason": "procalcitonin low; chest X-ray without consolidation"},
+    {"id": "E4", "ts": "2026-11-03T10:00", "action": "hold", "name": "lisinopril",
+     "reason": "acute kidney injury"},
+    {"id": "E5", "ts": "2026-11-04T09:00", "action": "start", "name": "potassium chloride",
+     "dose": "20 mEq", "route": "PO", "freq": "daily", "reason": "potassium 3.2 during diuresis"},
+    {"id": "E6", "ts": "2026-11-05T09:00", "action": "change", "name": "furosemide",
+     "dose": "40 mg", "route": "PO", "freq": "daily", "reason": "transition to oral diuretic"}
+  ],
+  "notes": [
+    {"id": "N1", "ts": "2026-11-02T07:30", "author": "ED physician",
+     "text": "68M with known heart failure, 3 days of worsening dyspnea, orthopnea and bilateral leg edema. BNP 1840. Admitted for acute decompensated heart failure. Started IV furosemide."},
+    {"id": "N2", "ts": "2026-11-03T11:00", "author": "Hospitalist",
+     "text": "Procalcitonin low and chest X-ray without consolidation; ceftriaxone stopped. Creatinine up from 1.1 to 1.6; holding lisinopril for acute kidney injury."},
+    {"id": "N3", "ts": "2026-11-04T10:00", "author": "Hospitalist",
+     "text": "Net negative 3.1 L since admission, dyspnea much improved. Potassium 3.2; starting oral potassium chloride. Creatinine improving to 1.4."},
+    {"id": "N4", "ts": "2026-11-05T10:30", "author": "Hospitalist",
+     "text": "Euvolemic on exam. Transitioned to oral furosemide 40 mg daily. Creatinine 1.3. Lisinopril remains on hold; cardiology to decide on restarting at follow-up. Stable for discharge."}
+  ],
+  "follow_up": [
+    {"with": "Cardiology clinic", "within_days": 7, "purpose": "volume status, decision on lisinopril"},
+    {"with": "Lab draw", "within_days": 3, "purpose": "basic metabolic panel (potassium, creatinine)"}
+  ]
+}

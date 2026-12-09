@@ -1,0 +1,17 @@
+---
+description: Deployment-oriented guidance for Ray Serve and inference pipelines.
+globs:
+  - "src/**/inference/**/*.py"
+  - "src/**/serve/**/*.py"
+  - "src/**/ray/**/*.py"
+alwaysApply: false
+---
+
+# Ray Inference Standards
+
+- Keep model/kernel logic framework-agnostic; Ray adapters should be thin.
+- Separate request validation, model invocation, and post-processing.
+- Define explicit input/output schemas for inference boundaries.
+- Make timeouts, retries, and concurrency limits configurable.
+- Log latency and failure metrics for each inference path.
+- Keep batch and streaming codepaths explicit; avoid hidden branching.

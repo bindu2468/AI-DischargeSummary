@@ -1,0 +1,15 @@
+---
+description: Version and change policy for the shared Cursor rules bundle.
+alwaysApply: true
+---
+
+# Rules Bundle Version
+
+- Bundle name: `kernel-research-gold-standard`
+- Version: `1.1.0`
+- Contract: changes to always-on rules require a version bump.
+
+## Versioning Policy
+- Patch: wording clarifications without behavior change.
+- Minor: new scoped rules or backward-compatible standards.
+- Major: changed defaults, stricter gates, or removed core rules.

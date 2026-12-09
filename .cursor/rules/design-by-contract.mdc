@@ -1,0 +1,22 @@
+---
+description: Apply fail-fast validation and light design-by-contract for public APIs.
+globs: "src/**/*.py"
+alwaysApply: false
+---
+
+# Design by Contract (Scoped)
+
+Use this rule for public APIs and business-critical logic.
+
+- Validate preconditions early with guard clauses.
+- Raise typed exceptions with clear messages.
+- Add O(1) postcondition checks when they are cheap and valuable.
+- Keep validations readable; do not add deep nesting.
+- Prefer explicit invariants at kernel boundaries (input domain, output shape, dtype/range).
+
+Optional tooling when already in use:
+- `icontract` decorators (`@require`, `@ensure`, `@invariant`)
+- `pydantic` validation (`@validate_call`, validators)
+
+If skipping a useful postcondition for cost reasons, annotate:
+- `# skip_postcondition: <one-sentence reason>`

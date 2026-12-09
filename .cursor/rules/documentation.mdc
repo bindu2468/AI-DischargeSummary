@@ -1,0 +1,18 @@
+---
+description: Documentation standards when working in docs and MkDocs config.
+globs:
+  - "docs/**/*.md"
+  - "mkdocs.yml"
+alwaysApply: false
+---
+
+# Documentation Standards (Scoped)
+
+Apply this rule only when generating or editing project documentation.
+
+- Keep docs clear, practical, and aligned with current code behavior.
+- Prefer concise pages over one-page-per-private-helper over-documentation.
+- Include examples for public APIs and major workflows.
+- Add Mermaid diagrams only where they materially improve understanding.
+- Keep cross-links accurate and update navigation when adding new docs pages.
+- When code changes significantly, update affected docs in the same task.

@@ -1,0 +1,34 @@
+{
+  "patient": {"id": "RB-2217", "name": "Maria Delgado", "age": 54, "sex": "F"},
+  "encounter": {"admitted": "2026-11-09T21:15", "discharged": "2026-11-12T11:00",
+                "reason": "Painful red swelling of the left lower leg"},
+  "home_meds": [
+    {"name": "metformin",  "dose": "1000 mg", "route": "PO", "freq": "BID"},
+    {"name": "amlodipine", "dose": "5 mg",    "route": "PO", "freq": "daily"}
+  ],
+  "med_events": [
+    {"id": "E4", "ts": "2026-11-11T16:00", "action": "start", "name": "metformin",
+     "dose": "1000 mg", "route": "PO", "freq": "BID", "reason": "renal function normal after contrast"},
+    {"id": "E3", "ts": "2026-11-11T16:00", "action": "start", "name": "cephalexin",
+     "dose": "500 mg", "route": "PO", "freq": "QID", "reason": "step-down to oral antibiotic"},
+    {"id": "E1", "ts": "2026-11-09T22:00", "action": "hold", "name": "metformin",
+     "reason": "IV contrast for CT"},
+    {"id": "E2", "ts": "2026-11-09T22:00", "action": "start", "name": "cefazolin",
+     "dose": "2 g", "route": "IV", "freq": "q8h", "reason": "cellulitis"},
+    {"id": "E5", "ts": "2026-11-11T16:00", "action": "stop", "name": "cefazolin",
+     "reason": "step-down to oral antibiotic"}
+  ],
+  "notes": [
+    {"id": "N1", "ts": "2026-11-09T21:45", "author": "ED physician",
+     "text": "54F with type 2 diabetes, 2 days of painful erythema of the left lower leg, temperature 38.4. CT without abscess or gas. Admitted for cellulitis; IV cefazolin started. Metformin held for IV contrast."},
+    {"id": "N2", "ts": "2026-11-10T09:30", "author": "Hospitalist",
+     "text": "Erythema receding inside the marked border. Afebrile overnight. Glucose controlled on sliding-scale insulin."},
+    {"id": "N3", "ts": "2026-11-11T15:30", "author": "Hospitalist",
+     "text": "Afebrile for 36 hours, erythema much improved. Switching to oral cephalexin to complete 7 days total. Creatinine normal after contrast; restarting metformin at home dose."},
+    {"id": "N4", "ts": "2026-11-12T09:00", "author": "Hospitalist",
+     "text": "Walking without difficulty. Stable for discharge. Primary care follow-up in one week."}
+  ],
+  "follow_up": [
+    {"with": "Primary care", "within_days": 7, "purpose": "check cellulitis resolution and glucose control"}
+  ]
+}

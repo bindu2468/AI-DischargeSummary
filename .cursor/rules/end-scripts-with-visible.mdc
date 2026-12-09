@@ -1,0 +1,17 @@
+---
+description: Add a visible terminal marker line at the end of Python scripts.
+globs: "**/*.py"
+alwaysApply: true
+---
+
+# Script End Marker
+
+Apply this only to runnable scripts (files that contain `if __name__ == "__main__":`).
+
+Do not add this marker to library modules that are only imported.
+
+For runnable scripts, end the file with the exact dashed line below on a separate final line, with no trailing spaces:
+
+#---------------------------------------------------------------------------------------------------
+
+This marker line is an explicit exception to max-column-width enforcement.
